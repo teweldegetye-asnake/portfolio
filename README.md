@@ -4,8 +4,13 @@
 Welcome to my personal portfolio! This project showcases my skills, projects, and background as a Computer Science graduate interested in web development.
 
 <h2>Technologies Used</h2>
-HTML5 — website structure
-CSS3 — styling and responsive design
+<ol>
+<li><b>HTML5</b> — website structure</li>
+<li><b>CSS3</b> — styling and responsive design</li>
+<li><b>JavaScript</b> — Functionality, DOM manipulation and event handling</li>
+<li><b>Bootstrap 5</b> — Responsive design and ready-made components</li>
+<li><b>jQuery</b> — Simplified DOM manipulation and event handling</li>
+</ol>
 
 <h2>Features</h2>
 Personal introduction and background
@@ -26,6 +31,7 @@ Open index.html in your web browser.
 Note: Keep the original folder structure unchanged so the HTML file can correctly load its source files.
 
 <h2>Author</h2>
+<p>Tewelde Getye</p>
 Computer Science Graduate
 
 <h2>License</h2>
