@@ -5,7 +5,13 @@
         <meta name="viewport" content="width=device-width,initial-scale=1.0">
         <title>Educational certificates</title>
         <link rel="stylesheet" href="header.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/css/bootstrap.min.css" rel="stylesheet"
+              integrity="sha384-aFq/bzH65dt+w6FI2ooMVUpc+21e0SRygnTpmBvdBgSdnuTN7QbdgL+OapgHtvPp" crossorigin="anonymous">
         <style>
+            body{
+                background-color: honeydew;
+                font-family: sans-serif;
+            }
             @media(min-width: 700px){
             .container{
                 display: grid;
@@ -16,19 +22,26 @@
     </head>
     <body>
          <header>
+            <h1 class="text-start d-inline ms-1 text-shadow">TEWELDE GETYE</h1>
+          <div class="header">
+            <button id="menu">☰</button>
             <nav>
             <div class="head"><a href="./index.html">Home</a></div>
             <div class="head"><a href="./aboutme.html">About Me</a></div>
             <div class="head"><a href="./projects.html">Projects</a></div>
             <div class="head"><a href="./education.html">Education Certificates</a></div>
             </nav>
+          </div>
         </header>
 
-    <div class="container">
+    <div class="container allinone">
         <div class="result"><iframe src="./sources/UNIVERSITY RESULT.pdf" width="100%" height="600px"></iframe> </div>
         <div class="udacity"><iframe src="./sources/Udacity.pdf" width="100%" height="600px"></iframe> </div>
         <div class="letter1"><iframe src="./sources/letter1.pdf" width="100%" height="600px"></iframe> </div>
         <div class="letter2"><iframe src="./sources/letter2.pdf" width="100%" height="600px"></iframe> </div>
+        <div class="codealpha"><iframe src="./sources/Tewelde Getye codalpha.pdf" width="100%" height="600px"></iframe> </div>
     </div>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="projects.js"></script>
     </body>
 </html>
